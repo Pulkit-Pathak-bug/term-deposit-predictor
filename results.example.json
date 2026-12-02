@@ -1,0 +1,16 @@
+{
+  "_comment": "Shape of the file your training script should write. Numbers here are placeholders, not targets.",
+  "dummy": {"cv_roc_auc_mean": 0.5, "cv_pr_auc_mean": 0.11},
+  "models": {
+    "any_name_you_like": {
+      "cv_roc_auc_mean": 0.0, "cv_roc_auc_std": 0.0,
+      "cv_pr_auc_mean": 0.0, "cv_pr_auc_std": 0.0,
+      "n_folds": 5
+    }
+  },
+  "with_duration": {"cv_roc_auc_mean": 0.0},
+  "threshold": {"value": 0.0, "precision": 0.0, "recall": 0.0},
+  "permutation_importance_top5": ["feature", "feature", "feature", "feature", "feature"],
+  "time_split": {"roc_auc": 0.0},
+  "test": {"model": "any_name_you_like", "roc_auc": 0.0, "pr_auc": 0.0, "times_evaluated": 1}
+}

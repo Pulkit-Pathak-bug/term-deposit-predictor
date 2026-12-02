@@ -1,0 +1,24 @@
+# Project 1: tell the tests where YOUR code is.
+# Format for code entries:  "path/to/your_file.py:your_function_name"
+# Leave an entry as "" until you have built it; its tests are skipped, not failed.
+# Name files and functions whatever you like. Only the behaviour is checked.
+
+[results]
+path = "results.json"        # where your training script writes its numbers
+
+[m1]
+eda_notebook = ""            # e.g. "notebooks/eda.ipynb"
+
+[m2]
+# A function f(df) -> (X_train, X_test, y_train, y_test).
+# df is the raw bank DataFrame including the target column "y" ("yes"/"no").
+split = ""
+# A function f() -> an UNFITTED scikit-learn Pipeline that accepts the RAW
+# feature DataFrame (strings, "unknown" values and all) and ends in a classifier.
+pipeline = ""
+
+[m3]
+# A function f(X, y) -> (w, b): logistic regression by gradient descent in NumPy.
+# X is a float array (n, d), already standardised. y is an int array of 0/1.
+# Give any learning-rate / steps arguments default values.
+scratch_logreg = ""
